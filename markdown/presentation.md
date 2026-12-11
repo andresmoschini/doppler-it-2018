@@ -11,9 +11,9 @@ Indicar que esto se refiere al tema de transformación cultural, que hay un mont
 ---
 name: que-es-esto
 layout: false
-## ¿Que es _**"Esto"**_?
+## ¿Qué es _**"Esto"**_?
 
-Es difícil expresar que es _**"Esto"**_.
+Es difícil expresar qué es _**"Esto"**_.
 
 ???
 
@@ -52,7 +52,7 @@ layout: false
 >
 > _**Anyone that doesn’t read this book will be replaced by someone who has.**_
 >
-> — Thomas A. Limoncelli, coauthor of The Practice of Cloud System Administration. [Accelerate Ebook](https://makingsense.slack.com/files/U04U7GL8D/FFK3H0280/accelerate_-_forsgren_phd.mobi)
+> — Thomas A. Limoncelli, coauthor of The Practice of Cloud System Administration. *Accelerate*
 
 ???
 
@@ -67,7 +67,7 @@ La mayoría de esas _empresas/productos/equipos_, tienen unas características c
 ---
 name: que-es-esto
 layout: false
-## ¿Que es _**"esto"**_?
+## ¿Qué es _**"esto"**_?
 
 > _XPers often joke, with some justification, that Scrum is just XP without the technical practices that make it work._
 >
@@ -78,7 +78,7 @@ _**"Esto"**_ no es solo ser _Ágiles_, sino serlo de la forma en que funciona.
 ---
 name: que-es-lo-que-funciona
 layout: false
-## ¿Que es lo que funciona?
+## ¿Qué es lo que funciona?
 
 --
 
@@ -86,7 +86,7 @@ layout: false
 
 ???
 
-Ejemplo de los sacapuntas, y por que en nuestro rubro es peor aún.
+Ejemplo de los sacapuntas, y por qué en nuestro rubro es peor aún.
 
 --
 
@@ -123,18 +123,18 @@ Ejemplo de los sacapuntas, y por que en nuestro rubro es peor aún.
 ---
 name: que-es-lo-que-funciona-2
 layout: false
-## ¿Que es lo que funciona?
+## ¿Qué es lo que funciona?
 
 .image-scaled[![Overall Research Program](overall-research-program.png)]
 
- — Ver [Accelerate's Trasformation Practices](https://devops-research.com/assets/transformation_practices.pdf)
+ — Ver [Accelerate's Transformation Practices](https://devops-research.com/assets/transformation_practices.pdf)
 
-* [Accelerate](https://makingsense.slack.com/files/U04U7GL8D/FFK3H0280/accelerate_-_forsgren_phd.mobi), [14 puntos de Deming](https://www.educadictos.com/calidad-total-los-14-puntos-de-deming/), [Cultura Generativa de Westrum](https://qualitysafety.bmj.com/content/13/suppl_2/ii22), [DevOps](https://es.atlassian.com/devops), [Lean Manufacturing](https://es.wikipedia.org/wiki/Lean_manufacturing), [Extreme programing](https://es.wikipedia.org/wiki/Programaci%C3%B3n_extrema), [Uncle Bob](https://www.youtube.com/playlist?list=PLEMyUWan0SG6OLZEOu0ZPd5z4Q5QAw8zh), [Martin Fowler](https://martinfowler.com/articles/agile-aus-2018.html), [Ron Jeffries](https://ronjeffries.com/categories/success/), etc.
+* *Accelerate*, [14 puntos de Deming](https://www.educadictos.com/calidad-total-los-14-puntos-de-deming/), Cultura Generativa de Westrum, [DevOps](https://es.atlassian.com/devops), [Lean Manufacturing](https://es.wikipedia.org/wiki/Lean_manufacturing), [Extreme programming](https://es.wikipedia.org/wiki/Programaci%C3%B3n_extrema), [Uncle Bob](https://www.youtube.com/playlist?list=PLEMyUWan0SG6OLZEOu0ZPd5z4Q5QAw8zh), [Martin Fowler](https://martinfowler.com/articles/agile-aus-2018.html), [Ron Jeffries](https://ronjeffries.com/categories/success/), etc.
 
 ---
 name: que-tiene-que-ver-con-2018
 layout: false
-## ¿Y que tiene que ver 2018 con _**"esto"**_?
+## ¿Y qué tiene que ver 2018 con _**"esto"**_?
 
 En _**"esto"**_ es en lo que nos estuvimos esforzando durante 2018, tenemos varios avances y estamos orientados.
 
